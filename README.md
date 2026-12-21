@@ -231,3 +231,7 @@ docker compose up -d
 ```
 
 Grafana is provisioned to auto-import a basic Redis dashboard. For production use, provide a managed Redis or a proper Redis Cluster and update environment variables accordingly.
+
+## License
+
+Original material covered by this repository is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Third-party materials retain their own terms. See [LICENSING.md](LICENSING.md) for scope and earlier-release information.

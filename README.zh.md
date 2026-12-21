@@ -102,3 +102,7 @@ docker compose up -d
 该仓库遵循项目根目录的许可说明（如有）。
 
 （自动生成：中文 README，可根据需要补充部署/生产化说明）
+
+## 许可证
+
+本仓库中有权授权的原创内容采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。第三方代码与素材保留原有条款，范围与历史版本说明见 [LICENSING.md](LICENSING.md)。
